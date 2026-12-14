@@ -15,7 +15,6 @@
   <meta name="theme-color" content="#262a31">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/montserrat-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/gb-base.css">
   <link rel="stylesheet" href="assets/css/brio.css">
@@ -94,13 +93,11 @@
   </div>
 
   <main class="container py-8" id="main">
-    <header class="gb-pagehead">
-      <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><a class="breadcrumb-link" href="blog.html">Blog</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Small pilot</span></li></ol></nav>
-      <h1>Growing a launch from a <b>small pilot</b></h1>
-    </header>
     <div class="row g-6">
       <div class="col-12 lg:col-8">
-        <article class="gb-panel gb-open">
+        <article class="gb-panel">
+          <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><a class="breadcrumb-link" href="blog.html">Blog</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Small pilot</span></li></ol></nav>
+          <h1>Growing a launch from a <b>small pilot</b></h1>
           <p class="gb-meta"><span>By Asha N.</span><time datetime="2026-12-08">8 December 2026</time><a href="categories.html">Strategy</a><span>4 min read</span></p>
           <figure class="gb-figure"><img src="assets/images/photos/blog-pilot.jpg" srcset="assets/images/photos/blog-pilot-640.jpg 640w, assets/images/photos/blog-pilot.jpg 960w" sizes="(width < 36rem) calc(100vw - 4.5rem), 46rem" alt="Three people around a laptop and paper prototypes, one giving feedback" width="800" height="400"><figcaption>A few beds first, the whole field later.</figcaption></figure>
           <p class="lead">Test with a handful of customers first: a pilot turns guesses into facts before the big day.</p>
@@ -118,13 +115,13 @@
           <nav class="gb-prevnext" aria-label="More articles"><a href="article.html" rel="prev">‹ Setting up shop: our first trade fair</a><a href="article.html" rel="next">Ten habits of meetings that end on time ›</a></nav>
         </article>
       </div>
-      <aside class="col-12 lg:col-4 d-flex flex-column gap-6 gb-side" aria-label="Sidebar">
+      <aside class="col-12 lg:col-4 d-flex flex-column gap-6" aria-label="Sidebar">
         <div class="gb-notice">
           <button class="gb-close" type="button" data-gb-dismiss aria-label="Close site updates"></button>
           <h2 class="gb-block-title">Site <b>Updates</b></h2>
           <p class="gb-small mb-0 text-reset">Read our <a href="blog.html">blog</a>: the client portal is live, and project pages now show who is working on what. The blog has the details of every new feature.</p>
         </div>
-        <form class="gb-panel" action="profile.html" data-bs-validate novalidate>
+        <form class="gb-panel gb-box4" action="profile.html" data-bs-validate novalidate>
           <h2 class="gb-block-title">User <b>login</b></h2>
           <div class="form-field"><div class="form-floating"><label for="sideUser">Username</label><input type="text" placeholder=" " class="form-control" id="sideUser" autocomplete="username" required aria-describedby="sideUserErr"></div><div class="invalid-feedback" id="sideUserErr">Enter your username.</div></div>
       <div class="form-field"><div class="form-floating"><label for="sidePass">Password</label><input placeholder=" " class="form-control" id="sidePass" type="password" autocomplete="current-password" required aria-describedby="sidePassErr"></div><div class="invalid-feedback" id="sidePassErr">Enter your password.</div></div>

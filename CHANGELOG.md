@@ -2,6 +2,17 @@
 
 Notable changes to Brio. Versions follow [semantic versioning](https://semver.org/); below 1.0, a minor version may include breaking changes, marked **Breaking**.
 
+## 0.4.0
+
+- **Breaking:** the look introduced in 0.3.0 is withdrawn; Brio looks as it did before
+  - Gone again: the slate title band, the slate, deep and sky bands, the picture wall, title strip and round pictures, the zigzag blog, the work tiles and the charcoal side block (`gb-pagehead`, `gb-band-slate`, `gb-band-deep`, `gb-band-sky`, `gb-wall`, `gb-strip`, `gb-rounds`, `gb-zig`, `gb-work`, `gb-side`, `gb-open`)
+  - Montserrat and `assets/fonts/` are gone; titles use the device's own fonts again
+  - Back: the hero's side picture, lead line, point and slide dots (`gb-hero-art`, `gb-hero-lead`, `gb-hero-point`)
+- The hero and accent bands also carry a plain background colour: they are painted with `border-image`, which contrast checkers do not read, so they reported light text on the page colour
+- Green and red status colours are deeper, so success and error text, badges, buttons and progress bars pass AA contrast (the brighter Bootstrap defaults gave 2.8:1 to 4.4:1)
+- Carousel dots sit 12px apart, which gives each one the room a touch target needs
+- Components: the hidden loading skeleton no longer repeats `aria-hidden`
+
 ## 0.3.0
 
 - **Breaking:** `typography.html`, `blocks.html` and `states.html` are merged into a new Components page (`components.html`: `#type`, `#boxes`, `#presets`, `#states`), which also shows every Bootstrap 6 element live, with the code to copy and motion examples.

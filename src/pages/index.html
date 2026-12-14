@@ -2,108 +2,102 @@
 <!-- description: Brio is a free Bootstrap 6 theme for studio portfolios: work grid, case study, blog and contact, in light and dark, with ten AA-checked colour presets. -->
     <h1 class="visually-hidden">Brio, a Bootstrap 6 theme for studios</h1>
     <nav class="gb-rail" aria-label="On this page">
-      <a href="#work">Work</a><a href="#about">About</a><a href="#why">Why Brio</a><a href="#how">How we work</a><a href="#news">Blog</a>
+      <a href="#showcase">Highlights</a><a href="#work">Work</a><a href="#why">Why Brio</a><a href="#blocks">Blocks</a>
     </nav>
     <section class="gb-hero" aria-roledescription="carousel" aria-label="Highlights">
       <div class="carousel" id="showcase">
         <div class="carousel-inner">
-          <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="1 of 3"><p class="gb-hero-title">Plain to read, clear to use: a theme for studios.</p></div>
-          <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="2 of 3"><p class="gb-hero-title">Ten colour presets, each checked for contrast.</p></div>
-          <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="3 of 3"><p class="gb-hero-title">Light, dark or automatic, as the reader prefers.</p></div>
+          <div class="carousel-item active" role="group" aria-roledescription="slide" aria-label="1 of 3">
+            <div class="gb-hero-text"><p class="gb-hero-title">Plain to read<br>clear to use</p>
+              <p class="gb-hero-lead">Brio keeps pages light and open, so your work and your story stay easy to find.</p>
+              <div class="gb-hero-point"><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-target"/></svg></span><p><b>Calm layout</b><br>Wide margins and quiet colours give every block room.</p></div>
+              <a class="btn gb-btn-accent" href="components.html#boxes">See the blocks</a>
+            </div>
+            <img class="gb-hero-art" src="assets/images/hero/brio-studio.jpg" width="480" height="300" alt="" fetchpriority="high">
+          </div>
+          <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="2 of 3">
+            <div class="gb-hero-text"><p class="gb-hero-title">Ten colour<br>presets</p>
+              <p class="gb-hero-lead">Each preset is checked for WCAG AA contrast in light and dark mode.</p>
+              <div class="gb-hero-point"><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-pen"/></svg></span><p><b>Your colours</b><br>Or pick any colour: the customizer makes it a full preset.</p></div>
+              <a class="btn gb-btn-accent" href="components.html#presets">Try the presets</a>
+            </div>
+            <img class="gb-hero-art" src="assets/images/hero/brio-presets.jpg" width="480" height="300" alt="" loading="lazy">
+          </div>
+          <div class="carousel-item" role="group" aria-roledescription="slide" aria-label="3 of 3">
+            <div class="gb-hero-text"><p class="gb-hero-title">Day and<br>night</p>
+              <p class="gb-hero-lead">Light, dark or automatic: Brio follows the device, or your own choice.</p>
+              <div class="gb-hero-point"><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-chart"/></svg></span><p><b>No web fonts</b><br>Titles use rounded fonts your device already has.</p></div>
+              <a class="btn gb-btn-accent" href="components.html#type">Read the type</a>
+            </div>
+            <img class="gb-hero-art" src="assets/images/hero/brio-daynight.jpg" width="480" height="300" alt="" loading="lazy">
+          </div>
         </div>
         <div class="gb-showcase-nav">
           <button class="gb-arrow" type="button" data-bs-target="#showcase" data-bs-slide="prev" aria-label="Previous slide"><span class="carousel-icon-prev" aria-hidden="true"></span></button>
           <button class="gb-arrow" type="button" data-bs-target="#showcase" data-bs-slide="next" aria-label="Next slide"><span class="carousel-icon-next" aria-hidden="true"></span></button>
+          <div class="carousel-indicators">
+            <button type="button" class="active" data-bs-target="#showcase" data-bs-slide-to="0" aria-label="Slide 1" aria-current="true"></button>
+            <button type="button" data-bs-target="#showcase" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#showcase" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          </div>
         </div>
       </div>
     </section>
-    <ul class="gb-wall" id="work" aria-label="Selected work">
-      <li><a href="project.html"><img src="assets/images/photos/brio-nursery.jpg" srcset="assets/images/photos/brio-nursery-640.jpg 640w, assets/images/photos/brio-nursery.jpg 960w" sizes="(width < 48rem) 50vw, 18rem" alt="" width="800" height="400" fetchpriority="high"><span>Green Row nurseries</span></a></li>
-      <li><a href="project.html"><img src="assets/images/photos/brio-market.jpg" srcset="assets/images/photos/brio-market-640.jpg 640w, assets/images/photos/brio-market.jpg 960w" sizes="(width < 48rem) 50vw, 18rem" alt="" width="800" height="400" fetchpriority="high"><span>Harbour food market</span></a></li>
-      <li><a href="project.html"><img src="assets/images/photos/brio-legal.jpg" srcset="assets/images/photos/brio-legal-640.jpg 640w, assets/images/photos/brio-legal.jpg 960w" sizes="(width < 48rem) 50vw, 18rem" alt="" width="800" height="400" loading="lazy"><span>Northside legal</span></a></li>
-      <li><a href="project.html"><img src="assets/images/photos/brio-coffee.jpg" srcset="assets/images/photos/brio-coffee-640.jpg 640w, assets/images/photos/brio-coffee.jpg 960w" sizes="(width < 48rem) 50vw, 18rem" alt="" width="800" height="400" loading="lazy"><span>Kite coffee roasters</span></a></li>
-      <li><a href="project.html"><img src="assets/images/photos/brio-clinic.jpg" srcset="assets/images/photos/brio-clinic-640.jpg 640w, assets/images/photos/brio-clinic.jpg 960w" sizes="(width < 48rem) 50vw, 18rem" alt="" width="800" height="400" loading="lazy"><span>Open door clinic</span></a></li>
-      <li><a href="project.html"><img src="assets/images/photos/brio-festival.jpg" srcset="assets/images/photos/brio-festival-640.jpg 640w, assets/images/photos/brio-festival.jpg 960w" sizes="(width < 48rem) 50vw, 18rem" alt="" width="800" height="400" loading="lazy"><span>Fieldwork festival</span></a></li>
-      <li><a href="blog.html"><img src="assets/images/photos/blog-pilot.jpg" srcset="assets/images/photos/blog-pilot-640.jpg 640w, assets/images/photos/blog-pilot.jpg 960w" sizes="(width < 48rem) 50vw, 18rem" alt="" width="800" height="400" loading="lazy"><span>From the blog</span></a></li>
-      <li><a href="about.html"><img src="assets/images/photos/brio-team.jpg" srcset="assets/images/photos/brio-team-640.jpg 640w, assets/images/photos/brio-team.jpg 960w" sizes="(width < 48rem) 50vw, 18rem" alt="" width="800" height="400" loading="lazy"><span>Meet the studio</span></a></li>
-    </ul>
 
-    <section class="gb-band-sky" id="about" aria-labelledby="about-title">
-      <div class="gb-strip"><h2 class="gb-lead-title" id="about-title"><b>About Brio:</b> a bold, flat theme for studios that show their work.</h2></div>
-      <ul class="gb-rounds">
-        <li><img src="assets/images/hero/brio-studio.jpg" alt="" width="480" height="300" loading="lazy"><h3>Calm <b>layout</b></h3><p class="gb-small mb-0">Wide bands and one accent colour give every block room.</p></li>
-        <li><img src="assets/images/hero/brio-presets.jpg" alt="" width="480" height="300" loading="lazy"><h3>Ten <b>presets</b></h3><p class="gb-small mb-0">Or pick any colour: the customizer turns it into a full preset.</p></li>
-        <li><img src="assets/images/hero/brio-daynight.jpg" alt="" width="480" height="300" loading="lazy"><h3>Day and <b>night</b></h3><p class="gb-small mb-0">Brio follows the device, or the reader's own choice.</p></li>
-      </ul>
-    </section>
+    <h2 class="gb-lead-title"><b>Studio:</b> brands, websites and campaigns that last.</h2>
+    <div class="row g-6">
+      <div class="col-12 lg:col-8 d-flex flex-column gap-6">
+        <section class="px-3">
+          <h2 class="h1">Brio <b>makes brands people remember</b></h2>
+          <p class="gb-small mb-0">A small design studio for brands, websites and campaigns: clear ideas, carefully made.</p>
+        </section>
 
-    <section class="gb-band-deep" id="why" aria-labelledby="overview">
+        <section class="gb-panel" id="work">
+          <h2 class="gb-block-title">Latest <b>work</b></h2>
+          <div class="row g-5">
+            <article class="col-12 md:col-6"><figure class="gb-figure"><img src="assets/images/photos/brio-nursery.jpg" srcset="assets/images/photos/brio-nursery-640.jpg 640w, assets/images/photos/brio-nursery.jpg 960w" sizes="(width < 48rem) calc(100vw - 4.5rem), 24rem" alt="" width="800" height="400" loading="lazy"></figure><h3 class="h5"><a href="project.html">Green Row nurseries</a></h3><p class="gb-meta mb-0"><span>Brand</span><span>Website</span></p></article>
+            <article class="col-12 md:col-6"><figure class="gb-figure"><img src="assets/images/photos/brio-market.jpg" srcset="assets/images/photos/brio-market-640.jpg 640w, assets/images/photos/brio-market.jpg 960w" sizes="(width < 48rem) calc(100vw - 4.5rem), 24rem" alt="" width="800" height="400" loading="lazy"></figure><h3 class="h5"><a href="project.html">Harbour food market</a></h3><p class="gb-meta mb-0"><span>Campaign</span><span>Print</span></p></article>
+          </div>
+          <a class="d-inline-block mt-5 fs-sm fw-bold text-decoration-none" href="work.html">All work</a>
+        </section>
+      </div>
+
+      {{include:sidebar}}
+    </div>
+
+
+    <section class="gb-band-accent" id="why" aria-labelledby="overview">
       <h2 class="gb-lead-title" id="overview"><b>Why Brio:</b> six reasons it stays out of your way.</h2>
       <ul class="gb-feature-grid list-unstyled mb-0">
         <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-target"/></svg></span><div><h3>Focused</h3><p class="mb-0">One clear job per block, so each page is easy to scan.</p></div></li>
         <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-pen"/></svg></span><div><h3>Yours to edit</h3><p class="mb-0">Colours, fonts and corners live in one custom.css file.</p></div></li>
-        <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-chart"/></svg></span><div><h3>Light</h3><p class="mb-0">Bootstrap 6 and one small font file: nothing else to download.</p></div></li>
+        <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-chart"/></svg></span><div><h3>Light</h3><p class="mb-0">Nothing to download beyond Bootstrap 6 itself.</p></div></li>
         <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-map"/></svg></span><div><h3>Accessible</h3><p class="mb-0">AA contrast, visible focus and full keyboard use.</p></div></li>
         <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-mega"/></svg></span><div><h3>Feedback states</h3><p class="mb-0">Errors, loading and inline editing, styled alike.</p></div></li>
         <li><span class="gb-leaf" aria-hidden="true"><svg><use href="assets/icons/sprite.svg#i-data"/></svg></span><div><h3>Built to release</h3><p class="mb-0">Each theme ships as one self-contained zip.</p></div></li>
       </ul>
     </section>
 
-    <section class="gb-band-slate gb-tabs" id="how" aria-labelledby="how-title">
-      <h2 class="gb-lead-title mb-5" id="how-title"><b>How we work:</b> three steps, one team from start to finish.</h2>
-      <ul class="nav nav-tabs" role="tablist">
-        <li class="nav-item" role="none"><button class="nav-link active" id="ht1" data-bs-toggle="tab" data-bs-target="#hp1" type="button" role="tab" aria-controls="hp1" aria-selected="true">Listen</button></li>
-        <li class="nav-item" role="none"><button class="nav-link" id="ht2" data-bs-toggle="tab" data-bs-target="#hp2" type="button" role="tab" aria-controls="hp2" aria-selected="false">Make</button></li>
-        <li class="nav-item" role="none"><button class="nav-link" id="ht3" data-bs-toggle="tab" data-bs-target="#hp3" type="button" role="tab" aria-controls="hp3" aria-selected="false">Launch</button></li>
-      </ul>
-      <div class="tab-content">
-        <div class="tab-pane fade show active" id="hp1" role="tabpanel" aria-labelledby="ht1" tabindex="0"><p class="gb-big">One workshop, one page of notes.</p><p class="mb-0">We meet your team, your customers and your numbers. You get a one-page brief that says what the work must do, for whom, and how we will know it worked.</p></div>
-        <div class="tab-pane fade" id="hp2" role="tabpanel" aria-labelledby="ht2" tabindex="0"><p class="gb-big">Three routes, each with a reason.</p><p class="mb-0">We show three ideas, not ten. You choose one, we refine it in two rounds and test it with real people before anything is final.</p></div>
-        <div class="tab-pane fade" id="hp3" role="tabpanel" aria-labelledby="ht3" tabindex="0"><p class="gb-big">Files, guides and a calm launch day.</p><p class="mb-0">You receive every file, a short guide your team will actually read, and our help for the first month after launch.</p></div>
-      </div>
-    </section>
-
-    <div class="row g-6" id="news">
-      <div class="col-12 lg:col-8">
-        <h2 class="gb-lead-title"><b>From the blog:</b> notes from the studio table.</h2>
-        <ul class="gb-zig">
-          <li>
-        <a href="article.html" tabindex="-1" aria-hidden="true"><img src="assets/images/photos/blog-pilot.jpg" srcset="assets/images/photos/blog-pilot-640.jpg 640w, assets/images/photos/blog-pilot.jpg 960w" sizes="(width < 48rem) calc(100vw - 3rem), 34rem" alt="" width="800" height="400" loading="lazy"></a>
-        <div>
-          <h3><a href="article.html"><b>Strategy:</b> Growing a launch from a small pilot</a></h3>
-          <p class="gb-meta"><span>By Asha N.</span><time datetime="2026-12-08">8 Dec 2026</time></p>
-          <p>Test with a handful of customers first: a pilot turns guesses into facts before the big day.</p>
-          <a class="btn gb-btn-dark" href="article.html">Read more<span class="visually-hidden">: Growing a launch from a small pilot</span></a>
+    <div class="row g-6 mt-6" id="blocks">
+      <div class="col-12 md:col-4">
+        <div class="gb-panel gb-box7 gb-title1 h-100">
+          <h2 class="gb-block-title">Bootstrap <b>6</b></h2>
+          <p class="gb-small">Brio uses Bootstrap 6's grid and tokens for simple, consistent layouts in every project.</p>
+          <a class="btn gb-btn-dark" href="components.html#boxes">Learn more<span class="visually-hidden"> about Bootstrap 6 in Brio</span></a>
         </div>
-          </li>
-          <li>
-            <a href="article.html" tabindex="-1" aria-hidden="true"><img src="assets/images/photos/blog-fair.jpg" srcset="assets/images/photos/blog-fair-640.jpg 640w, assets/images/photos/blog-fair.jpg 960w" sizes="(width < 48rem) calc(100vw - 3rem), 34rem" alt="" width="800" height="400" loading="lazy"></a>
-            <div>
-              <h3><a href="article.html"><b>Planning:</b> Setting up shop: our first trade fair</a></h3>
-              <p class="gb-meta"><span>By Ravi K.</span><time datetime="2026-11-29">29 Nov 2026</time></p>
-              <p>Twelve demos, one checklist and a shared calendar kept the stand calm for the team and for visitors.</p>
-              <a class="btn gb-btn-dark" href="article.html">Read more<span class="visually-hidden">: Setting up shop: our first trade fair</span></a>
-            </div>
-          </li>
-          <li>
-            <a href="article.html" tabindex="-1" aria-hidden="true"><img src="assets/images/photos/blog-meeting.jpg" srcset="assets/images/photos/blog-meeting-640.jpg 640w, assets/images/photos/blog-meeting.jpg 960w" sizes="(width < 48rem) calc(100vw - 3rem), 34rem" alt="" width="800" height="400" loading="lazy"></a>
-            <div>
-              <h3><a href="article.html"><b>Guides:</b> Ten habits of meetings that end on time</a></h3>
-              <p class="gb-meta"><span>By Mia L.</span><time datetime="2026-11-17">17 Nov 2026</time></p>
-              <p>A clear goal, a short agenda and a named owner for each next step make meetings worth having.</p>
-              <a class="btn gb-btn-dark" href="article.html">Read more<span class="visually-hidden">: Ten habits of meetings that end on time</span></a>
-            </div>
-          </li>
-        </ul>
-        <a class="btn gb-btn-light" href="blog.html">All posts</a>
       </div>
-
-      {{include:sidebar}}
+      <div class="col-12 md:col-4">
+        <div class="gb-panel gb-box5 h-100">
+          <h2 class="gb-block-title">Demo <b>pages</b></h2>
+          <p class="gb-small">Each look ships with a <b>demo page</b> showing the <b>theme</b>, its content blocks and modules.</p>
+          <a class="btn gb-btn-light" href="components.html#type">Tell me more<span class="visually-hidden"> about the demo pages</span></a>
+        </div>
+      </div>
+      <div class="col-12 md:col-4">
+        <div class="gb-panel gb-box10 h-100">
+          <h2 class="gb-block-title">Open <b>source</b></h2>
+          <p class="fs-sm">Every colour and font lives in one <b>custom.css</b> file, so you can make Brio yours in minutes.</p>
+          <a class="btn gb-btn-dark" href="components.html#presets">Tell me more<span class="visually-hidden"> about the colour presets</span></a>
+        </div>
+      </div>
     </div>
-
-    <section class="gb-band-deep" aria-labelledby="start-title">
-      <h2 class="gb-lead-title mb-4" id="start-title"><b>Start a project:</b> tell us what you are making.</h2>
-      <p class="gb-big mb-4">+49 30 0000 0000</p>
-      <p>Or write a few lines about the job. We answer within two working days, with a fixed quote.</p>
-      <a class="btn gb-btn-accent" href="contact.html">Write to the studio</a>
-    </section>

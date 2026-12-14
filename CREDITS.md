@@ -10,6 +10,6 @@ Brio's code, page text, icons and logo mark are original work by Ganesh Butcha, 
 | Member drawings | `assets/images/members/` | Drawn by hand for this project |
 | Logo mark, favicon, app icon | `assets/images/favicon.svg`, `apple-touch-icon.png`, inline in the pages | Drawn by hand for Brio |
 | Icons | `assets/icons/sprite.svg` | Drawn by hand for this project |
-| Title font | `assets/fonts/montserrat-latin-wght.woff2` | Montserrat, © The Montserrat Project Authors, SIL Open Font License 1.1 ([licence](assets/fonts/OFL.txt)); Latin subset from Fontsource 5.3.1. Body text uses the fonts the reader's device already has. |
+| Fonts | — | None shipped: Brio uses the fonts the reader's device already has |
 
 The names, people, companies and prices in the demo pages are examples, not real data. Replace them, and the pictures, with your own before going live.

@@ -15,7 +15,6 @@
   <meta name="theme-color" content="#262a31">
   <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
-  <link rel="preload" href="assets/fonts/montserrat-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/vendor/bootstrap/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/gb-base.css">
   <link rel="stylesheet" href="assets/css/brio.css">
@@ -94,14 +93,12 @@
   </div>
 
   <main class="container py-8" id="main">
-    <header class="gb-pagehead">
-      <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Contact</span></li></ol></nav>
-      <h1>Get in <b>touch</b></h1>
-      <p class="lead">Tell us about your project. We reply within two working days. Fields marked * are required.</p>
-    </header>
     <div class="row g-6">
       <div class="col-12 lg:col-8">
-        <section class="gb-panel gb-open">
+        <section class="gb-panel">
+          <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Contact</span></li></ol></nav>
+          <h1>Get in <b>touch</b></h1>
+          <p class="gb-small">Tell us about your project. We reply within two working days. Fields marked * are required.</p>
           <form id="contactForm" action="contact.html" data-bs-validate data-gb-summary novalidate>
             <div class="row g-4">
               <div class="col-12 sm:col-6"><div class="form-field"><div class="form-floating"><label for="cName">Name *</label><input type="text" placeholder=" " class="form-control" id="cName" autocomplete="name" required aria-describedby="cNameErr"></div><div class="invalid-feedback" id="cNameErr">Enter your name.</div></div></div>
@@ -114,8 +111,8 @@
           </form>
         </section>
       </div>
-      <aside class="col-12 lg:col-4 d-flex flex-column gap-6 gb-side" aria-label="Contact details">
-        <section class="gb-panel">
+      <aside class="col-12 lg:col-4 d-flex flex-column gap-6" aria-label="Contact details">
+        <section class="gb-panel gb-box4">
           <h2 class="gb-block-title">Visit <b>us</b></h2>
           <ul class="list-unstyled gb-small d-grid gap-4 mb-0">
             <li><b>Brio</b><br>1 Example Road, Sample Town</li>

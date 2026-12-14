@@ -10,7 +10,7 @@ A free Bootstrap 6 theme for studios and portfolios. Work, a case study, service
 - A [Components page](https://gb-themes.github.io/brio/components.html) with every Brio block and every Bootstrap 6 element, live, with the code to copy
 - Light, dark and automatic mode; ten colour presets, each checked for WCAG AA contrast
 - Clear form errors, loading states and inline editing; motion that stays still for people who ask for less
-- No build tools needed: plain HTML, CSS and a little JavaScript; one small title font ships with the theme
+- No build tools needed: plain HTML, CSS and a little JavaScript; system fonts, so nothing to download
 
 ## Quick start
 
