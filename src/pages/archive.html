@@ -1,0 +1,25 @@
+<!-- title: Archive -->
+<!-- description: Every Brio blog post, filtered by month and year. -->
+    <header class="gb-pagehead">
+      <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Archive</span></li></ol></nav>
+      <h1>Article <b>archive</b></h1>
+    </header>
+    <div class="row g-6">
+      <div class="col-12 lg:col-8">
+        <section class="gb-panel gb-open">
+          <form class="d-flex flex-wrap gap-4 align-items-center my-5" action="archive.html">
+            <div class="form-field gb-min-10"><div class="form-floating"><label for="arMonth">Month</label><select class="form-control" id="arMonth" name="m"><option>All months</option><option>December</option><option>November</option><option>October</option></select></div></div>
+            <div class="form-field gb-min-7"><div class="form-floating"><label for="arYear">Year</label><select class="form-control" id="arYear" name="y"><option>2026</option><option>2025</option></select></div></div>
+            <button class="btn gb-btn-dark" type="submit">Filter</button>
+          </form>
+          <ul class="gb-results">
+            <li><h2><a href="article.html">Growing a launch from a small pilot</a></h2><p class="gb-meta mb-0"><time datetime="2026-12-08">8 Dec 2026</time><span>Strategy</span></p></li>
+            <li><h2><a href="article.html">Setting up shop: our first trade fair</a></h2><p class="gb-meta mb-0"><time datetime="2026-11-29">29 Nov 2026</time><span>Planning</span></p></li>
+            <li><h2><a href="article.html">Ten habits of meetings that end on time</a></h2><p class="gb-meta mb-0"><time datetime="2026-11-17">17 Nov 2026</time><span>Guides</span></p></li>
+            <li><h2><a href="article.html">A short guide to clear pricing pages</a></h2><p class="gb-meta mb-0"><time datetime="2026-10-30">30 Oct 2026</time><span>Guides</span></p></li>
+            <li><h2><a href="article.html">Our client portal is live</a></h2><p class="gb-meta mb-0"><time datetime="2026-10-12">12 Oct 2026</time><span>Site news</span></p></li>
+          </ul>
+        </section>
+      </div>
+      {{include:sidebar}}
+    </div>

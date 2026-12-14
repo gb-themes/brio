@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sample feed: replace example.com with your site's address and list your own posts -->
+<rss version="2.0">
+  <channel>
+    <title>Brio blog</title>
+    <link>https://example.com/blog.html</link>
+    <description>News, guides and stories from the Brio studio.</description>
+    <language>en</language>
+    <item><title>Growing a launch from a small pilot</title><link>https://example.com/article.html</link><guid isPermaLink="false">brio-small-pilot</guid><pubDate>Tue, 08 Dec 2026 09:00:00 +0100</pubDate><description>Test with a handful of customers first: a pilot turns guesses into facts before the big day.</description></item>
+    <item><title>Setting up shop: our first trade fair</title><link>https://example.com/article.html</link><guid isPermaLink="false">brio-trade-fair</guid><pubDate>Sun, 29 Nov 2026 09:00:00 +0100</pubDate><description>Twelve demos, one checklist and a shared calendar kept the stand calm.</description></item>
+    <item><title>Ten habits of meetings that end on time</title><link>https://example.com/article.html</link><guid isPermaLink="false">brio-meeting-habits</guid><pubDate>Tue, 17 Nov 2026 09:00:00 +0100</pubDate><description>A clear goal, a short agenda and a named owner for each next step.</description></item>
+    <item><title>Why we show three logo routes, not ten</title><link>https://example.com/article.html</link><guid isPermaLink="false">brio-logo-routes</guid><pubDate>Fri, 30 Oct 2026 09:00:00 +0100</pubDate><description>Three routes, each with a reason.</description></item>
+    <item><title>A new home for the studio</title><link>https://example.com/article.html</link><guid isPermaLink="false">brio-new-home</guid><pubDate>Mon, 12 Oct 2026 09:00:00 +0200</pubDate><description>More wall, more light and a bigger table: we moved across the yard.</description></item>
+  </channel>
+</rss>

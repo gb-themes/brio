@@ -1,0 +1,31 @@
+<!-- title: Search -->
+<!-- description: Search Brio pages and blog posts. -->
+<!-- robots: noindex -->
+    <header class="gb-pagehead">
+      <nav aria-label="Breadcrumb"><ol class="breadcrumb gb-crumbs"><li class="breadcrumb-item"><a class="breadcrumb-link" href="index.html">Home</a></li><li class="breadcrumb-divider" aria-hidden="true"></li><li class="breadcrumb-item"><span class="breadcrumb-link" aria-current="page">Search</span></li></ol></nav>
+      <h1>Search <b>results</b></h1>
+    </header>
+    <div class="row g-6">
+      <div class="col-12 lg:col-8">
+        <section class="gb-panel gb-open">
+          <form class="gb-searchbar my-5" role="search" action="search.html">
+            <label class="visually-hidden" for="sq">Search the site</label>
+            <input class="form-control" id="sq" name="q" type="search" value="launch">
+            <button class="btn gb-btn-dark" type="submit"><svg width="14" height="14" aria-hidden="true"><use href="assets/icons/sprite.svg#i-search"/></svg> Search</button>
+          </form>
+          <fieldset class="d-flex flex-wrap gap-5 gb-small mb-5">
+            <legend class="visually-hidden">Match</legend>
+            <div class="form-field"><input type="radio" class="radio" name="match" id="mAll" checked><label for="mAll">All words</label></div>
+            <div class="form-field"><input type="radio" class="radio" name="match" id="mAny"><label for="mAny">Any word</label></div>
+            <div class="form-field"><input type="radio" class="radio" name="match" id="mExact"><label for="mExact">Exact phrase</label></div>
+          </fieldset>
+          <p class="gb-small" role="status">3 results for <b>launch</b></p>
+          <ul class="gb-results">
+            <li><h2><a href="article.html">Growing a <mark>launch</mark> from a small pilot</a></h2><p class="gb-small mb-1">Test with a handful of customers first: a pilot turns guesses into facts before the big day…</p><p class="gb-meta mb-0"><span>Strategy</span><time datetime="2026-12-08">8 Dec 2026</time></p></li>
+            <li><h2><a href="archive.html"><mark>Launch</mark> checklist, version two</a></h2><p class="gb-small mb-1">Twenty steps from first draft to go-live, each with an owner…</p><p class="gb-meta mb-0"><span>Guides</span><time datetime="2026-11-02">2 Nov 2026</time></p></li>
+            <li><h2><a href="contact.html">Plan your <mark>launch</mark> with us</a></h2><p class="gb-small mb-1">Tell us about your project and we will reply within two working days…</p><p class="gb-meta mb-0"><span>Pages</span></p></li>
+          </ul>
+        </section>
+      </div>
+      {{include:sidebar}}
+    </div>
