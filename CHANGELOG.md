@@ -2,6 +2,10 @@
 
 Notable changes to Brio. Versions follow [semantic versioning](https://semver.org/); below 1.0, a minor version may include breaking changes, marked **Breaking**.
 
+## 0.4.1
+
+- Components: five example blocks without a title are plain `div`s instead of `section`s, which clears the HTML checker's "Section lacks heading" warnings
+
 ## 0.4.0
 
 - **Breaking:** the look introduced in 0.3.0 is withdrawn; Brio looks as it did before
