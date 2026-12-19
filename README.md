@@ -4,6 +4,8 @@ A free Bootstrap 6 theme for studios and portfolios. Work, a case study, service
 
 **[See the live demo](https://gb-themes.github.io/brio/)** · [Download the latest release](https://github.com/gb-themes/brio/releases/latest)
 
+For the back office behind the site there is [Brio Admin](https://github.com/gb-themes/brio-admin) in the same look ([demo](https://gb-themes.github.io/brio-admin/)).
+
 ## What you get
 
 - 28 ready pages: home, work, project, services, pricing, about, blog, article, contact, newsletter, search, archive, profile, sign-in and password pages, legal pages, a brand page and a 404
